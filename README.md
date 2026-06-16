@@ -31,7 +31,7 @@ I'm transitioning from cloud support to **cloud engineering** — learning infra
 
 ### 💬 Let's Connect
 - 📧 Email: [sivasankaran640@gmail.com]
-- 🔗 LinkedIn: [[Your LinkedIn](https://www.linkedin.com/in/siva-sankaran-s-6462a13a4?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
+- 🔗 LinkedIn: [(https://www.linkedin.com/in/siva-sankaran-s-6462a13a4?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
 - 🌐 Location: Chennai, India
 
 ---
